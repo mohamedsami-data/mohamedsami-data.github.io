@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Sami — Data Analysis Portfolio</title>
+<meta name="description" content="Mohamed Sami, Business Information Systems student at Helwan University, building data analysis projects with Excel, SQL and Power BI.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">Mohamed Sami</a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero wrap">
+    <p class="pill">Open to remote data analyst internships</p>
+    <h1>I turn raw spreadsheets into<br><span class="accent">dashboards people can read.</span></h1>
+    <p class="lede">
+      Business Information Systems student at Helwan University. I work in Excel, SQL and
+      Power BI, and I am building a portfolio one real project at a time.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#work">See the work</a>
+      <a class="btn btn-ghost" href="mailto:m.sami.bis@gmail.com">m.sami.bis@gmail.com</a>
+    </div>
+  </section>
+
+  <section id="about" class="section wrap">
+    <h2 class="section-title">About</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          I am a second-year Business Information Systems student at Helwan University in Cairo,
+          graduating in 2029. The part I like is where a business question meets data: take a messy
+          file, clean it, ask one clear question, and answer it in a way someone can act on.
+        </p>
+        <p>
+          I learned Excel and Power BI through course work and self-study, finished the SQL
+          fundamentals, and I am working through Python now so the same analysis can move out of the
+          spreadsheet. I would like to do that work as a remote data analyst intern while I finish my
+          degree.
+        </p>
+      </div>
+      <div class="skills">
+        <h3>Tools I use</h3>
+        <ul class="skill-list">
+          <li><strong>Excel</strong><span>Power Query, PivotTables, charts, slicers, descriptive statistics</span></li>
+          <li><strong>SQL</strong><span>Selects, joins, grouping and aggregation</span></li>
+          <li><strong>Power BI</strong><span>Course work and dashboards; rebuilding my Excel dashboard here next</span></li>
+          <li><strong>Python</strong><span>Basics, in progress; pandas is next</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="section section-alt">
+    <div class="wrap">
+      <h2 class="section-title">Work</h2>
+
+      <article class="project">
+        <div class="project-media">
+          <a href="dashboard.jpg" target="_blank" rel="noopener">
+            <img src="dashboard.jpg" alt="The Excel dashboard: eight KPI cards across the top, category share pie chart, average purchase by category, age-group distribution and total sales by season, with gender, category, season and payment method slicers on the right.">
+          </a>
+        </div>
+        <div class="project-body">
+          <p class="project-kicker">University course project &middot; Team 23</p>
+          <h3 class="project-title">Customer Shopping Trends Dashboard</h3>
+          <p class="project-sub">Excel &middot; Power Query &middot; PivotTables &middot; Statistical analysis</p>
+          <p>
+            A team project for a statistical data analysis course: 3,900 customer records from a
+            raw Kaggle dataset, taken to a single dashboard screen. The research question was whether
+            the purchase amount differs across product categories, seasons and payment methods, and
+            whether it is related to customer age, review rating and previous purchases.
+          </p>
+          <p>
+            I cleaned the data in Power Query and built the pivot tables behind every number, then
+            assembled the dashboard: eight KPI cards, four charts, four slicers wired to all of the
+            pivots, and a written Key Insight. The workbook also carries a statistics sheet with a box
+            plot, a scatter plot and a Pearson correlation, which my teammates and I put together.
+          </p>
+          <p>
+            The eight KPI cards cover total customers, total sales, average purchase, average age and
+            average rating, plus the top category, the best season and average previous purchases.
+          </p>
+          <ul class="facts">
+            <li><span class="fact-num">3,900</span><span class="fact-label">customers in the data</span></li>
+            <li><span class="fact-num">$233,081</span><span class="fact-label">total sales</span></li>
+            <li><span class="fact-num">$59.76</span><span class="fact-label">average purchase</span></li>
+          </ul>
+          <p class="finding">
+            <strong>What came out of it:</strong> Clothing is the biggest category at $104,264, 44.7%
+            of total sales, and Fall is the strongest season. But the average purchase barely moves:
+            $57.17 in Outerwear against $60.26 in Footwear. Customers spend about the same whatever
+            they buy, which is the opposite of what the team expected when we started.
+          </p>
+          <p class="note">
+            Dataset: public Kaggle "Customer Shopping Trends" set (synthetic retail data). Built in
+            Excel; a Power BI version of the same dashboard is next.
+          </p>
+        </div>
+      </article>
+
+      <article class="project-next">
+        <h3>In progress</h3>
+        <p>
+          A second project on the Chinook music-store database: SQL queries first, the same questions
+          checked in pandas, then a Power BI dashboard on top. Not published yet.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="section wrap">
+    <h2 class="section-title">Contact</h2>
+    <p class="contact-lede">The fastest way to reach me is email. I answer every message.</p>
+    <div class="contact-grid">
+      <a class="contact-card" href="mailto:m.sami.bis@gmail.com">
+        <span class="contact-label">Email</span>
+        <span class="contact-value">m.sami.bis@gmail.com</span>
+      </a>
+      <a class="contact-card" href="https://www.linkedin.com/in/mohamed-sami-298543426/" target="_blank" rel="noopener">
+        <span class="contact-label">LinkedIn</span>
+        <span class="contact-value">linkedin.com/in/mohamed-sami-298543426</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>Mohamed Sami</span>
+    <span>Cairo, Egypt</span>
+  </div>
+</footer>
+
+</body>
+</html>
