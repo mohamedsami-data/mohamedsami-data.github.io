@@ -56,7 +56,7 @@
         <ul class="skill-list">
           <li><strong>Excel</strong><span>Power Query, PivotTables, charts, slicers, descriptive statistics</span></li>
           <li><strong>SQL</strong><span>Selects, joins, grouping and aggregation</span></li>
-          <li><strong>Power BI</strong><span>Course work and dashboards; rebuilding my Excel dashboard here next</span></li>
+          <li><strong>Power BI</strong><span>Course work and dashboards, including the Chinook dashboard on this page</span></li>
           <li><strong>Python</strong><span>Basics, in progress; pandas is next</span></li>
         </ul>
       </div>
@@ -111,11 +111,50 @@
         </div>
       </article>
 
+      <article class="project">
+        <div class="project-media">
+          <a href="chinook-dashboard.png" target="_blank" rel="noopener">
+            <img src="chinook-dashboard.png" alt="The Chinook sales dashboard: four KPI cards for total revenue, units sold, invoices and customers, a date slicer, a filled map of US sales by state, a donut of the top five countries by revenue, a revenue versus quantity scatter, the top tracks by units sold, monthly revenue and revenue by year.">
+          </a>
+        </div>
+        <div class="project-body">
+          <p class="project-kicker">Personal project &middot; SQL to dashboard</p>
+          <h3 class="project-title">Chinook Sales Dashboard</h3>
+          <p class="project-sub">Tools: SQL &middot; Power BI</p>
+          <p>
+            Chinook is a sample music-store database: invoices, invoice lines, tracks, artists and
+            customers. I started from the questions a store manager would actually ask, which
+            countries and artists bring in the money, how sales move month to month and year to year,
+            and who the best customers are. I wrote the SQL for each one in DBeaver, exported the
+            results, and built a Power BI dashboard on top of them.
+          </p>
+          <p>
+            The page opens on four KPI cards (revenue, units sold, invoices, customers) with a date
+            slicer across the top. Under them: a filled map of sales by US state, the top five
+            countries by revenue, revenue against quantity, the top tracks by units sold, monthly
+            revenue and revenue by year. The whole store fits on one dark screen.
+          </p>
+          <ul class="facts">
+            <li><span class="fact-num">$2.33K</span><span class="fact-label">total revenue</span></li>
+            <li><span class="fact-num">412</span><span class="fact-label">invoices</span></li>
+            <li><span class="fact-num">59</span><span class="fact-label">customers</span></li>
+          </ul>
+          <p class="finding">
+            <strong>What came out of it:</strong> the USA drives 38% of revenue, and one track,
+            "Dazed and Confused", is the best seller by units.
+          </p>
+          <p class="note">
+            Dataset: the public Chinook sample database (lerocha/chinook-database). Queries written in
+            DBeaver and exported to CSV, then modelled and visualised in Power BI Desktop.
+          </p>
+        </div>
+      </article>
+
       <article class="project-next">
         <h3>In progress</h3>
         <p>
-          A second project on the Chinook music-store database: SQL queries first, the same questions
-          checked in pandas, then a Power BI dashboard on top. Not published yet.
+          Next: the same kind of analysis in Python with pandas, so it can move out of the
+          spreadsheet and the BI tool.
         </p>
       </article>
     </div>
