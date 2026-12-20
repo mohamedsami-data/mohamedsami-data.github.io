@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chinook Sales Dashboard &middot; Mohamed Sami</title>
+<meta name="description" content="A Power BI dashboard on the Chinook music-store database: revenue by country, top tracks, monthly and yearly revenue, built from SQL written in DBeaver.">
+<link rel="canonical" href="https://mohamedsami-data.github.io/chinook.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Mohamed Sami">
+<meta property="og:title" content="Chinook Sales Dashboard &middot; Mohamed Sami">
+<meta property="og:description" content="A Power BI dashboard on the Chinook music-store database: revenue by country, top tracks, monthly and yearly revenue, built from SQL written in DBeaver.">
+<meta property="og:url" content="https://mohamedsami-data.github.io/chinook.html">
+<meta property="og:image" content="https://mohamedsami-data.github.io/chinook-dashboard.png">
+<meta property="og:image:alt" content="The Chinook sales dashboard in Power BI: KPI cards, a map of US sales by state, top countries by revenue, top tracks, monthly and yearly revenue.">
+<meta property="og:image:width" content="902">
+<meta property="og:image:height" content="512">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mohamedsami-data.github.io/chinook-dashboard.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">Mohamed Sami</a>
+    <nav class="nav">
+      <a href="index.html#about">About</a>
+      <a href="index.html#work">Work</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="section wrap" style="padding-top:56px; padding-bottom:26px;">
+    <p class="project-kicker">Personal project &middot; SQL to dashboard</p>
+    <h1 style="font-size:clamp(1.9rem, 3.8vw, 2.6rem); line-height:1.12; letter-spacing:-0.02em;">Chinook Sales Dashboard</h1>
+    <p class="project-sub" style="margin-top:12px;">Tools: SQL &middot; Power BI</p>
+    <p class="lede">
+      SQL on the Chinook music-store database, then a Power BI dashboard that puts the whole store on
+      one dark screen: revenue, invoices, customers, countries, tracks and time.
+    </p>
+  </section>
+
+  <section class="wrap">
+    <div class="project-media" style="border:1px solid var(--line); border-radius:var(--radius); overflow:hidden;">
+      <a href="chinook-dashboard.png" target="_blank" rel="noopener">
+        <img src="chinook-dashboard.png" alt="The Chinook sales dashboard: four KPI cards for total revenue, units sold, invoices and customers, a date slicer, a filled map of US sales by state, a donut of the top five countries by revenue, a revenue versus quantity scatter, the top tracks by units sold, monthly revenue and revenue by year.">
+      </a>
+    </div>
+  </section>
+
+  <section class="section wrap" style="padding-top:40px;">
+    <p>
+      Chinook is a sample music-store database: invoices, invoice lines, tracks, artists and customers.
+      I started from the questions a store manager would actually ask, and wrote the SQL for each one
+      in DBeaver before touching a chart.
+    </p>
+    <ul class="facts" style="grid-template-columns:1fr;">
+      <li style="display:block;">
+        <span class="fact-label" style="display:block; margin-bottom:8px;">The questions</span>
+        <span style="display:block; color:var(--ink); line-height:1.9;">
+          Where does the revenue come from by country? &middot; Which artists and tracks sell best? &middot;
+          Who are the biggest customers? &middot; How does revenue move by year and by month? &middot;
+          Which sales rep brings in the most?
+        </span>
+      </li>
+    </ul>
+    <p>
+      I exported the query results to CSV and built the dashboard in Power BI Desktop. The page opens on
+      four KPI cards (revenue, units sold, invoices, customers) with a date slicer across the top. Under
+      them: a filled map of sales by US state, the top five countries by revenue, revenue against
+      quantity, the top tracks by units sold, monthly revenue and revenue by year. Everything sits on one
+      screen, so the whole store fits in a single view.
+    </p>
+    <ul class="facts">
+      <li><span class="fact-num">$2.33K</span><span class="fact-label">total revenue</span></li>
+      <li><span class="fact-num">412</span><span class="fact-label">invoices</span></li>
+      <li><span class="fact-num">59</span><span class="fact-label">customers</span></li>
+    </ul>
+    <p class="finding">
+      <strong>What came out of it:</strong> the USA drives 38% of revenue, and one track, "Dazed and
+      Confused", is the best seller by units.
+    </p>
+    <p class="note">
+      Dataset: the public Chinook sample database (lerocha/chinook-database). Queries written in DBeaver
+      and exported to CSV, then modelled and visualised in Power BI Desktop.
+    </p>
+    <p style="margin-top:28px;">
+      <a class="btn btn-ghost" href="index.html#work">&larr; Back to all work</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>Mohamed Sami</span>
+    <span>Cairo, Egypt</span>
+  </div>
+</footer>
+
+</body>
+</html>
